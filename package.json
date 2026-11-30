@@ -1,0 +1,54 @@
+{
+  "name": "n8n-nodes-plantain",
+  "version": "0.1.0",
+  "description": "n8n community node for Plantain: generate Nano Banana 2.1 images and 4–8s video clips with sound.",
+  "keywords": [
+    "n8n-community-node-package",
+    "plantain",
+    "image-generation",
+    "video-generation",
+    "nano-banana"
+  ],
+  "license": "MIT",
+  "homepage": "https://getplantain.com",
+  "author": {
+    "name": "Plantain",
+    "email": "hello@getplantain.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/getplantain/n8n-nodes-plantain.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "prepublishOnly": "npm run build && npm run lint",
+    "release": "n8n-node release"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/PlantainApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Plantain/Plantain.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^0.58.9",
+    "@types/node": "^22.0.0",
+    "eslint": "^9.25.0",
+    "n8n-workflow": "^2.49.7",
+    "typescript": "^5.8.0"
+  }
+}

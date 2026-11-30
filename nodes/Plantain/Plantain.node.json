@@ -1,0 +1,19 @@
+{
+  "node": "n8n-nodes-plantain.plantain",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Marketing & Content"],
+  "alias": ["nano banana", "image", "video", "ai image", "ai video", "plantain"],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://getplantain.com/docs"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://getplantain.com/docs"
+      }
+    ]
+  }
+}
