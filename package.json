@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-plantain",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n community node for Plantain: generate Nano Banana 2.1 images and 4–8s video clips with sound.",
   "keywords": [
     "n8n-community-node-package",
